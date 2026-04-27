@@ -1,0 +1,19 @@
+{
+  "knee_rank": 12,
+  "knee_citations": 72,
+  "n_above_knee": 12,
+  "per_property": {
+    "A_surrogate": 2,
+    "B_multi_obj": 4,
+    "C_small_budget": 1,
+    "D_agentic": 0,
+    "E_se_bench": 4
+  },
+  "unique_combinations": {
+    "A_surrogate": 1,
+    "B_multi_obj": 2,
+    "A_surrogate+C_small_budget": 1,
+    "E_se_bench": 2,
+    "B_multi_obj+E_se_bench": 2
+  }
+}
